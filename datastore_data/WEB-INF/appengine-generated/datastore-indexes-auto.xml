@@ -1,4 +1,20 @@
-<!-- Indices written at Thu, 31 Jul 2025 08:18:02 UTC -->
+<!-- Indices written at Fri, 1 Aug 2025 07:17:50 UTC -->
 
-<datastore-indexes autoGenerate="true"/>
+<datastore-indexes autoGenerate="true">
 
+    <!-- Used 5 times in query history -->
+    <datastore-index kind="UserContributionProficiencyModel" ancestor="false" source="auto">
+        <property name="deleted" direction="asc"/>
+        <property name="user_id" direction="asc"/>
+        <property name="score" direction="asc"/>
+    </datastore-index>
+
+    <!-- Used 12 times in query history -->
+    <datastore-index kind="GeneralFeedbackThreadModel" ancestor="false" source="auto">
+        <property name="deleted" direction="asc"/>
+        <property name="entity_id" direction="asc"/>
+        <property name="entity_type" direction="asc"/>
+        <property name="last_updated" direction="desc"/>
+    </datastore-index>
+
+</datastore-indexes>
