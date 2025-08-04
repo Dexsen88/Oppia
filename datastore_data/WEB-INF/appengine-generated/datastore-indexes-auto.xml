@@ -1,15 +1,15 @@
-<!-- Indices written at Fri, 1 Aug 2025 07:17:50 UTC -->
+<!-- Indices written at Mon, 4 Aug 2025 09:35:53 UTC -->
 
 <datastore-indexes autoGenerate="true">
 
-    <!-- Used 5 times in query history -->
+    <!-- Used 3 times in query history -->
     <datastore-index kind="UserContributionProficiencyModel" ancestor="false" source="auto">
         <property name="deleted" direction="asc"/>
         <property name="user_id" direction="asc"/>
         <property name="score" direction="asc"/>
     </datastore-index>
 
-    <!-- Used 12 times in query history -->
+    <!-- Used 5 times in query history -->
     <datastore-index kind="GeneralFeedbackThreadModel" ancestor="false" source="auto">
         <property name="deleted" direction="asc"/>
         <property name="entity_id" direction="asc"/>
