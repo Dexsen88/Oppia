@@ -1,8 +1,8 @@
-<!-- Indices written at Tue, 12 Aug 2025 09:37:49 UTC -->
+<!-- Indices written at Thu, 14 Aug 2025 09:50:00 UTC -->
 
 <datastore-indexes autoGenerate="true">
 
-    <!-- Used 3 times in query history -->
+    <!-- Used 2 times in query history -->
     <datastore-index kind="UserContributionProficiencyModel" ancestor="false" source="auto">
         <property name="deleted" direction="asc"/>
         <property name="user_id" direction="asc"/>
@@ -14,12 +14,6 @@
         <property name="deleted" direction="asc"/>
         <property name="entity_id" direction="asc"/>
         <property name="entity_type" direction="asc"/>
-        <property name="last_updated" direction="desc"/>
-    </datastore-index>
-
-    <!-- Used 8 times in query history -->
-    <datastore-index kind="QuestionSkillLinkModel" ancestor="false" source="auto">
-        <property name="skill_id" direction="asc"/>
         <property name="last_updated" direction="desc"/>
     </datastore-index>
 
