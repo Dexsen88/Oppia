@@ -1,12 +1,6 @@
-<!-- Indices written at Mon, 8 Sep 2025 09:57:07 UTC -->
+<!-- Indices written at Tue, 9 Sep 2025 09:49:57 UTC -->
 
 <datastore-indexes autoGenerate="true">
-
-    <!-- Used 7 times in query history -->
-    <datastore-index kind="QuestionSkillLinkModel" ancestor="false" source="auto">
-        <property name="skill_id" direction="asc"/>
-        <property name="last_updated" direction="desc"/>
-    </datastore-index>
 
     <!-- Used 4 times in query history -->
     <datastore-index kind="UserContributionProficiencyModel" ancestor="false" source="auto">
