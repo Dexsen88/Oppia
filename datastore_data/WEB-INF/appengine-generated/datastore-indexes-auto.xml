@@ -1,4 +1,4 @@
-<!-- Indices written at Fri, 12 Sep 2025 09:34:10 UTC -->
+<!-- Indices written at Mon, 15 Sep 2025 09:55:06 UTC -->
 
 <datastore-indexes autoGenerate="true">
 
@@ -9,7 +9,7 @@
         <property name="score" direction="asc"/>
     </datastore-index>
 
-    <!-- Used 2 times in query history -->
+    <!-- Used 4 times in query history -->
     <datastore-index kind="GeneralFeedbackThreadModel" ancestor="false" source="auto">
         <property name="deleted" direction="asc"/>
         <property name="entity_id" direction="asc"/>
